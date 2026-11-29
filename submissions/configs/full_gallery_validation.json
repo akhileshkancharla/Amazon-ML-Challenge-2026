@@ -1,0 +1,21 @@
+{
+  "baseline_commit": "c45b160",
+  "e03_commit": "37522d0",
+  "fixed_query_selection": {"seed": 17, "sample": 5000, "validation_role": "fold0", "expected_queries": 893},
+  "model_training_roles": ["fold1", "fold2", "fold3", "fold4"],
+  "lockbox_role": "excluded",
+  "gallery": "every training Source 2 and Source 3 record, with no forced truth targets",
+  "source2_rows": 5034616,
+  "source3_rows": 5285603,
+  "e02_index": "same fast_blocks implementation and settings as complete test inference",
+  "e02_per_key_limit": 40,
+  "e02_candidate_cap_per_source": 20,
+  "e03_weak_gate": "existing label-free weak_reasons on E02 full-gallery candidates and scores",
+  "e03_residual_channels": ["transliteration", "address_ngrams", "rare_numeric"],
+  "hybrid_policy": "E02 scores for ordinary queries; E03 retrieval and scores for weak queries only",
+  "e03_lexical_index": "same retained fields as E03 sampled-gallery experiment, all training targets",
+  "model_threshold_sweep": {"start": 0.60, "stop": 0.99, "step": 0.01},
+  "country_holdouts": [["US", "India"], ["India", "US"]],
+  "validation_index_timebox_hours": 4,
+  "test_inference_gate": "no E03 test index or inference before full-gallery E03 improvement and 1000-query runtime benchmark"
+}

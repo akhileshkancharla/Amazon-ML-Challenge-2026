@@ -1,0 +1,3 @@
+origin	https://github.com/megagonlabs/ditto.git (fetch)
+origin	https://github.com/megagonlabs/ditto.git (push)
+52985564a93fb11308439516d3e17a033d43ec8f

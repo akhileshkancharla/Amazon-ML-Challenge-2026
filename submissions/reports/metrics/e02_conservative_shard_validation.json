@@ -1,0 +1,186 @@
+{
+  "manifest_sha256": "4da3d3b73909c439167df4019189f4c61cd39371f258be45c0b75f837ba29da3",
+  "results": {
+    "00_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14189 empty, 85811 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "00_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_00\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14189 empty, 85811 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "01_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14312 empty, 85688 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "01_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_01\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14312 empty, 85688 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "02_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14130 empty, 85870 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "02_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_02\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14130 empty, 85870 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "03_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14224 empty, 85776 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "03_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_03\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14224 empty, 85776 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "04_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14249 empty, 85751 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "04_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_04\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14249 empty, 85751 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "05_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14093 empty, 85907 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "05_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_05\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14093 empty, 85907 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "06_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14049 empty, 85951 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "06_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_06\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14049 empty, 85951 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "07_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14314 empty, 85686 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "07_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_07\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14314 empty, 85686 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "08_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14175 empty, 85825 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "08_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_08\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14175 empty, 85825 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "09_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14244 empty, 85756 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "09_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_09\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14244 empty, 85756 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "10_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14108 empty, 85892 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "10_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_10\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14108 empty, 85892 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "11_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14415 empty, 85585 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "11_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_11\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14415 empty, 85585 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "12_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14226 empty, 85774 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "12_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_12\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14226 empty, 85774 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "13_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14226 empty, 85774 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "13_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_13\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14226 empty, 85774 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "14_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14137 empty, 85863 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "14_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_14\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14137 empty, 85863 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "15_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14429 empty, 85571 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "15_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_15\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14429 empty, 85571 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "16_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14361 empty, 85639 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "16_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_16\n  required S1 entities: 100000\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 100000 rows (14361 empty, 85639 non-empty).\n  candidate_pairs.tsv: 100000 rows (0 empty, 100000 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    },
+    "17_strict": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "  required S1 entities: 32544\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 32544 rows (4581 empty, 27963 non-empty).\n  candidate_pairs.tsv: 32544 rows (0 empty, 32544 non-empty).\nSTRICT PASS; scorer-manifest provenance not supplied\n"
+    },
+    "17_official": {
+      "passed": true,
+      "exit_code": 0,
+      "output": "ML Challenge 2026 \u2014 submission validator\n  test dir: artifacts\\e02_conservative_validation_shards_100k\\shard_17\n  required S1 entities: 32544\n  valid S2/S3 match IDs: 9969589\n  matching_results.tsv: 32544 rows (4581 empty, 27963 non-empty).\n  candidate_pairs.tsv: 32544 rows (0 empty, 32544 non-empty).\n\nPASS \u2014 no blocking issues found. Safe to submit.\n"
+    }
+  },
+  "passed": true
+}

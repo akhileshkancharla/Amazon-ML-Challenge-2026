@@ -1,0 +1,20 @@
+{
+  "seed": 17,
+  "lockbox_seed": 20260925,
+  "lockbox_fraction": 0.1,
+  "folds": 5,
+  "gallery_fraction": 0.05,
+  "query_count": 10000,
+  "max_name_k": 40,
+  "max_address_k": 30,
+  "max_combined_k": 30,
+  "max_suffix_k": 20,
+  "max_translit_k": 30,
+  "max_rare_k": 30,
+  "max_numeric_k": 20,
+  "max_exact_k": 30,
+  "rescue_k": 5,
+  "total_cap_per_source": 160,
+  "preserve_top": 5,
+  "max_query_grams": 12
+}

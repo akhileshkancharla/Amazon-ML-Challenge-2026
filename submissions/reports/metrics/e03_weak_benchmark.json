@@ -1,0 +1,19 @@
+{
+  "sample_queries": 1000,
+  "seconds": 2556.902536200003,
+  "seconds_per_query_mean": 2.5568110689999086,
+  "p50_seconds": 2.1792172499990556,
+  "p90_seconds": 4.140528039998026,
+  "p99_seconds": 8.975072292996991,
+  "candidates_per_weak_query_mean": 61.168,
+  "sample_by_country": {
+    "India": 628,
+    "US": 282,
+    "France": 90
+  },
+  "peak_working_set_bytes": 434057216,
+  "weak_sample_sha256": "02ef34cbdf423652da383bbec7ab1b743cacae0cde7eccb2c344fe6cfaff30bc",
+  "test_lexical_sha256": "da973eaff52c18d01069a272fdde06af6be8cd5a612b4d8e87d9339cb09ba919",
+  "projected_serial_residual_hours": 190.79705444703956,
+  "projection_limit": "retrieval only; excludes E03 scoring, output generation, and validation"
+}

@@ -1,0 +1,22 @@
+{
+  "decision_gate": "Use only if the 1000 weak-query full-test-gallery benchmark projects E03 delta inference beyond the remaining day",
+  "source_submission": "E02 from c45b160",
+  "source_scored_pairs_sha256": "21cde5f7581d59b88c068985b49ab3e320e996b3adf1b898017be95a7b74bfce",
+  "source_matching_sha256": "dfee90891d30e34b4e0f2777b86c24dae8c96c4508a83d054cfdd5f03addaa67",
+  "source_candidate_sha256": "9ec133edf14a8fc718aa22732d9c14c1d063fe830e706b646575fb40113e9d09",
+  "selected_validation": "fixed 893-query grouped fold0 against all 10320219 training Source 2/3 rows",
+  "global_threshold": 0.93,
+  "source_thresholds": null,
+  "unseen_country_threshold": null,
+  "unseen_country_policy": "the global 0.93 threshold applies to every country",
+  "numeric_conflict_rejection": false,
+  "margin_requirement": 0.0,
+  "cardinality_cap": null,
+  "full_gallery_macro_f05_at_0_70": 0.732960535748621,
+  "full_gallery_macro_f05_at_0_93": 0.7534095404805142,
+  "us_to_india_selected_threshold": 0.93,
+  "india_to_us_selected_threshold": 0.93,
+  "public_e02_score": 0.687,
+  "output_directory": "output_v2",
+  "preserve_e02_files": true
+}

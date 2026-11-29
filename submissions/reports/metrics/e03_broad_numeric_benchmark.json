@@ -1,0 +1,17 @@
+{
+  "queries": 1000,
+  "workers": 2,
+  "channels": [
+    "rare_numeric"
+  ],
+  "wall_seconds": 246.9107487000001,
+  "mean_worker_seconds_per_query": 0.45568095789996005,
+  "wall_seconds_per_query": 0.24691110409999964,
+  "p90_worker_seconds": 1.1099347099967418,
+  "channel_worker_seconds": {
+    "rare_numeric": 455.6778463000155
+  },
+  "peak_worker_working_set_bytes": 257757184,
+  "candidate_count_mean": 18.871,
+  "sample_sha256": "02ef34cbdf423652da383bbec7ab1b743cacae0cde7eccb2c344fe6cfaff30bc"
+}

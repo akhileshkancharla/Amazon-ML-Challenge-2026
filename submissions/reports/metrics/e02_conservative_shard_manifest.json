@@ -1,0 +1,14 @@
+{
+  "identity": {
+    "matching_sha256": "d2d9cbd09c486d5e0b5d1e18968111c1761a217cbeecc42d8c6965c37a493925",
+    "candidate_sha256": "9ec133edf14a8fc718aa22732d9c14c1d063fe830e706b646575fb40113e9d09",
+    "source1_sha256": "3d4a32c54c2ca9c53fd7c2be105bf26f708f94c4d2f88eb370972a195665c2f5",
+    "source2_sha256": "79d906c7497af2ace70aa277f6e334a652094909de99bd6c57b53420b6a7b2dd",
+    "source3_sha256": "850942b11d2a4343486ed0834e28bce9f3b385f3fd497fd60ccf4ea3b8bda035",
+    "shard_queries": 100000,
+    "expected_queries": 1732544
+  },
+  "shards": 18,
+  "queries": 1732544,
+  "secondary_files_are_hardlinks": true
+}

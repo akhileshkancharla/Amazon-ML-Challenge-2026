@@ -1,0 +1,14 @@
+{
+  "linked_target_rows_per_seed": 7638365,
+  "truth_sha256": "70bc1d8a16c667e0155c2105d0ab2ebe41d7e7a85d8a529e3ca81c6c3a5af037",
+  "files": {
+    "17": {
+      "sha256": "505764ff34be3f281cd3051d8035298c110ffab343b42fcf17795ba5dfcf2f45",
+      "bytes": 342706374
+    },
+    "43": {
+      "sha256": "57dc3817c4274364ca696301a0a87d596d3a60e0845e147aa1898bcd724b4d5b",
+      "bytes": 342706374
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "test_queries": 1732544,
+  "e02_candidate_pairs": 50288193,
+  "weak_fraction": 0.15505695670643863,
+  "weak_reasons": {
+    "no_selected_matches": 202845,
+    "low_best_probability": 222878,
+    "low_best_second_margin": 164030,
+    "name_address_disagreement": 36396,
+    "small_neighborhood": 305
+  },
+  "weak_by_country": {
+    "France": 26642,
+    "India": 169042,
+    "US": 72959
+  },
+  "sample_queries": 1000,
+  "sample_sha256": "02ef34cbdf423652da383bbec7ab1b743cacae0cde7eccb2c344fe6cfaff30bc",
+  "gate_limit": "exact weak gate except best-candidate retrieval-channel features are unnecessary for name/address similarity",
+  "weak_queries": 268643
+}

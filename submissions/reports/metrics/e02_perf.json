@@ -1,0 +1,33 @@
+{
+  "parts": 1,
+  "queries_processed_this_invocation": 5000,
+  "candidate_pairs_processed_this_invocation": 138916,
+  "matches_processed_this_invocation": 883,
+  "seconds_this_invocation": 51.63438070000848,
+  "threshold": 0.7,
+  "run_identity": {
+    "model_sha256": "22652658b481ffc86ad3b5cd2686e230bb0cb2fda1a33839e9b42d3ae3e856c1",
+    "model_config_sha256": "953a4e6ca40043d976ff2e2045ef9537affbee88bb5103e5274b1bba8a7a79fb",
+    "index_metadata_sha256": "0d33d6bdad1300ade6e5266352f928b2d169a4f4d8a8d4d92a392ab1ec4b7b47",
+    "test_source1_sha256": "959b9d160c124c1499c4ba56ac188ba2ec7c4c1a77b48afdedcb2664841b5b12",
+    "part_queries": 5000,
+    "predict_batch_queries": 100
+  },
+  "files": {
+    "matching": {
+      "path": "artifacts\\e02_perf_output_final\\matching_results.tsv",
+      "bytes": 80092,
+      "sha256": "87a8b39d2174357eab133ebd69259ea7a68f481a88068b2bbd55d33b055c246d"
+    },
+    "candidate": {
+      "path": "artifacts\\e02_perf_output_final\\candidate_pairs.tsv",
+      "bytes": 1854794,
+      "sha256": "e05033e146d1f0446edc5bc75b8893d4466d711463ce22a00e4d5646b23a2ecf"
+    },
+    "scored": {
+      "path": "artifacts\\e02_perf_work_final\\scored_pairs.tsv",
+      "bytes": 5779981,
+      "sha256": "36cff8687c04704dafe53748e5e38b7397081ae8d5726fdb89181a3778b1053d"
+    }
+  }
+}

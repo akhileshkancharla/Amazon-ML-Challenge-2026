@@ -1,0 +1,143 @@
+{
+  "queries": 2206821,
+  "edges": 7638365,
+  "components": 2206821,
+  "seeds": {
+    "17": {
+      "manifest": "artifacts\\e00_folds\\folds_seed17.tsv",
+      "sha256": "33c2d1a8c8b5ecdf5ba2ef1a56681a92cd09998dd9b87581efe9d1816f5ec7ea",
+      "roles": {
+        "fold4": {
+          "queries": 396823,
+          "country:US": 238258,
+          "cardinality:3-4": 182321,
+          "country:India": 158565,
+          "cardinality:5+": 103607,
+          "cardinality:2": 67268,
+          "cardinality:0": 22215,
+          "cardinality:1": 21412
+        },
+        "lockbox": {
+          "queries": 220861,
+          "country:US": 132670,
+          "cardinality:5+": 57398,
+          "cardinality:3-4": 101809,
+          "cardinality:2": 37275,
+          "country:India": 88191,
+          "cardinality:1": 11967,
+          "cardinality:0": 12412
+        },
+        "fold1": {
+          "queries": 398049,
+          "country:US": 239231,
+          "cardinality:3-4": 183265,
+          "cardinality:2": 67701,
+          "cardinality:0": 22306,
+          "country:India": 158818,
+          "cardinality:1": 21403,
+          "cardinality:5+": 103374
+        },
+        "fold2": {
+          "queries": 397019,
+          "country:US": 237513,
+          "cardinality:5+": 102918,
+          "country:India": 159506,
+          "cardinality:2": 68101,
+          "cardinality:3-4": 182690,
+          "cardinality:1": 21372,
+          "cardinality:0": 21938
+        },
+        "fold3": {
+          "queries": 396999,
+          "country:India": 159033,
+          "cardinality:3-4": 182175,
+          "country:US": 237966,
+          "cardinality:5+": 103585,
+          "cardinality:2": 67351,
+          "cardinality:0": 22496,
+          "cardinality:1": 21392
+        },
+        "fold0": {
+          "queries": 397070,
+          "country:US": 237995,
+          "cardinality:5+": 103367,
+          "cardinality:0": 21880,
+          "country:India": 159075,
+          "cardinality:3-4": 182696,
+          "cardinality:2": 67516,
+          "cardinality:1": 21611
+        }
+      },
+      "components": 2206821
+    },
+    "43": {
+      "manifest": "artifacts\\e00_folds\\folds_seed43.tsv",
+      "sha256": "797f411c5361c3232330a33cc8974dcf8c3b9c917073418189b11807a2217a8c",
+      "roles": {
+        "fold3": {
+          "queries": 398035,
+          "country:US": 239269,
+          "cardinality:3-4": 183180,
+          "country:India": 158766,
+          "cardinality:5+": 103447,
+          "cardinality:2": 67464,
+          "cardinality:1": 21529,
+          "cardinality:0": 22415
+        },
+        "lockbox": {
+          "queries": 220861,
+          "country:US": 132670,
+          "cardinality:5+": 57398,
+          "cardinality:3-4": 101809,
+          "cardinality:2": 37275,
+          "country:India": 88191,
+          "cardinality:1": 11967,
+          "cardinality:0": 12412
+        },
+        "fold4": {
+          "queries": 397677,
+          "country:US": 238439,
+          "cardinality:3-4": 182790,
+          "cardinality:5+": 103949,
+          "country:India": 159238,
+          "cardinality:0": 22075,
+          "cardinality:2": 67633,
+          "cardinality:1": 21230
+        },
+        "fold2": {
+          "queries": 396897,
+          "country:US": 237580,
+          "cardinality:5+": 103232,
+          "country:India": 159317,
+          "cardinality:2": 67580,
+          "cardinality:3-4": 182397,
+          "cardinality:0": 22120,
+          "cardinality:1": 21568
+        },
+        "fold1": {
+          "queries": 397154,
+          "country:US": 238495,
+          "cardinality:3-4": 182533,
+          "cardinality:2": 67555,
+          "cardinality:5+": 103327,
+          "cardinality:1": 21453,
+          "country:India": 158659,
+          "cardinality:0": 22286
+        },
+        "fold0": {
+          "queries": 396197,
+          "country:US": 237180,
+          "cardinality:2": 67705,
+          "country:India": 159017,
+          "cardinality:0": 21939,
+          "cardinality:3-4": 182247,
+          "cardinality:5+": 102896,
+          "cardinality:1": 21410
+        }
+      },
+      "components": 2206821
+    }
+  },
+  "source1_sha256": "591af0e1dfeb65cab71ea6ee8cb69df00f92d6ba6fa79e05746c938775d14973",
+  "truth_sha256": "70bc1d8a16c667e0155c2105d0ab2ebe41d7e7a85d8a529e3ca81c6c3a5af037"
+}

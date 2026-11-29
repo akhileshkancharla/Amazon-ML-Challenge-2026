@@ -1,0 +1,8 @@
+{
+  "rule": "predict the empty set for every Source-1 entity",
+  "queries": 2206821,
+  "empty_truth_queries": 123247,
+  "truth_edges": 7638365,
+  "macro_f05": 0.05584820880352326,
+  "truth_sha256": "70bc1d8a16c667e0155c2105d0ab2ebe41d7e7a85d8a529e3ca81c6c3a5af037"
+}

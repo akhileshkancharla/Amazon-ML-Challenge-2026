@@ -1,0 +1,26 @@
+{
+  "machine": {
+    "cpu_logical_count": 8,
+    "physical_memory_bytes": 16905961472,
+    "disk_total_bytes": 409982726144,
+    "disk_free_bytes_at_report": 311817625600
+  },
+  "measured": {
+    "indexed_gallery_records": 547229,
+    "full_training_gallery_records": 10320219,
+    "index_build_seconds": 838.954519699997,
+    "sharded_query_and_evaluation_seconds": 795.9279637,
+    "benchmark_queries": 1000,
+    "index_bytes": 1359437824,
+    "query_artifact_bytes_excluding_hardlink": 111798102,
+    "observed_sum_individual_process_peak_rss_bytes": 289378304
+  },
+  "linear_projections_not_measured": {
+    "full_gallery_index_bytes": 25637705715,
+    "full_gallery_index_build_seconds": 15822,
+    "all_training_queries_seconds_at_sampled_gallery": 1756471,
+    "all_training_candidate_pairs_at_sampled_gallery": 608700816,
+    "all_training_query_artifact_bytes_at_sampled_gallery": 246718399254
+  },
+  "limitations": "Linear projections ignore larger postings, cache effects and source-dependent throughput. Full-gallery query time may be higher; process peak sum is a sampled upper bound, not a continuously monitored simultaneous peak. No full-training retrieval result is claimed."
+}

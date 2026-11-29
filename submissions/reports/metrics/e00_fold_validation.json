@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": {
+    "source1_hash_equal": true,
+    "truth_hash_equal": true,
+    "query_count_equal": true,
+    "edge_count_equal": true,
+    "no_shared_secondary_owner": true,
+    "no_duplicate_full_reference_signature": true,
+    "no_normalized_signature_duplicates:US": true,
+    "no_normalized_signature_duplicates:India": true,
+    "manifest_hash:17": true,
+    "role_total:17": true,
+    "component_count:17": true,
+    "manifest_hash:43": true,
+    "role_total:43": true,
+    "component_count:43": true,
+    "fixed_lockbox_count": true,
+    "manifest_rows_equal_queries": true,
+    "query_and_component_order_equal": true,
+    "fixed_lockbox_membership": true
+  },
+  "role_totals": {
+    "17": {
+      "fold4": 396823,
+      "lockbox": 220861,
+      "fold1": 398049,
+      "fold2": 397019,
+      "fold3": 396999,
+      "fold0": 397070
+    },
+    "43": {
+      "fold3": 398035,
+      "lockbox": 220861,
+      "fold4": 397677,
+      "fold2": 396897,
+      "fold1": 397154,
+      "fold0": 396197
+    }
+  },
+  "interpretation": "Every component is one S1 query here; independent audit found no shared target ownership or duplicate full signature. Thus positive-edge and full-signature components cannot span roles."
+}

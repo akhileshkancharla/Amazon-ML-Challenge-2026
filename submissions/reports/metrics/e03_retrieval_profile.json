@@ -1,0 +1,258 @@
+{
+  "queries": 50,
+  "channels": {
+    "transliteration": {
+      "calls": 50,
+      "seconds": 68.05523039998661,
+      "returned": 1200,
+      "pair_feature_seconds": 0.7112774999986868,
+      "pair_feature_pairs": 480
+    },
+    "address_ngrams": {
+      "calls": 50,
+      "seconds": 53.511656000002404,
+      "returned": 1200,
+      "pair_feature_seconds": 0.6709233999936259,
+      "pair_feature_pairs": 480
+    },
+    "rare_numeric": {
+      "calls": 50,
+      "seconds": 22.11112090001552,
+      "returned": 936,
+      "pair_feature_seconds": 0.49515080000128364,
+      "pair_feature_pairs": 336
+    }
+  },
+  "sql": {
+    "lexical:SELECT r.entity_id,bm25(fts2) FROM fts2 JOIN records2 r ON r.rowid=fts2.rowid WHERE fts2 MATCH ? AND r.country=? ORDER BY bm25(fts2),r.entity_id LIMIT ?": {
+      "calls": 139,
+      "rows": 3450,
+      "execute_seconds": 72.10851730003196,
+      "fetch_seconds": 0.05887590000202181
+    },
+    "lexical:SELECT r.entity_id,bm25(fts3) FROM fts3 JOIN records3 r ON r.rowid=fts3.rowid WHERE fts3 MATCH ? AND r.country=? ORDER BY bm25(fts3),r.entity_id LIMIT ?": {
+      "calls": 139,
+      "rows": 3457,
+      "execute_seconds": 67.25678869998956,
+      "fetch_seconds": 0.05137989998183912
+    },
+    "blocks:SELECT entity_id,name,address,country FROM records WHERE entity_id=?": {
+      "calls": 6907,
+      "rows": 6907,
+      "execute_seconds": 1.8362315997728729,
+      "fetch_seconds": 0.039484400433138944
+    }
+  },
+  "functions_by_own_time": [
+    {
+      "function": "core.py:96:<genexpr>",
+      "calls": 2798888,
+      "own_seconds": 0.7901293,
+      "cumulative_seconds": 1.2664090000000001
+    },
+    {
+      "function": "core.py:95:<genexpr>",
+      "calls": 1861200,
+      "own_seconds": 0.46270540000000004,
+      "cumulative_seconds": 0.6820106
+    },
+    {
+      "function": "core.py:99:transliterate",
+      "calls": 22254,
+      "own_seconds": 0.4287326,
+      "cumulative_seconds": 1.7166116
+    },
+    {
+      "function": "core.py:92:norm",
+      "calls": 66762,
+      "own_seconds": 0.13951370000000002,
+      "cumulative_seconds": 2.8912459000000004
+    },
+    {
+      "function": "pair_features.py:35:features",
+      "calls": 2592,
+      "own_seconds": 0.107062,
+      "cumulative_seconds": 0.7674700000000001
+    },
+    {
+      "function": "residual.py:87:quality",
+      "calls": 6907,
+      "own_seconds": 0.08385350000000001,
+      "cumulative_seconds": 2.0546337
+    },
+    {
+      "function": "core.py:129:views",
+      "calls": 11127,
+      "own_seconds": 0.08013790000000001,
+      "cumulative_seconds": 3.6721106000000003
+    },
+    {
+      "function": "pair_features.py:30:chargrams",
+      "calls": 10368,
+      "own_seconds": 0.0781288,
+      "cumulative_seconds": 0.0887647
+    },
+    {
+      "function": "pair_features.py:26:jaccard",
+      "calls": 10368,
+      "own_seconds": 0.0420265,
+      "cumulative_seconds": 0.0455355
+    },
+    {
+      "function": "e03_profile.py:49:execute",
+      "calls": 7185,
+      "own_seconds": 0.0309378,
+      "cumulative_seconds": 141.2229244
+    },
+    {
+      "function": "residual.py:45:_fetch",
+      "calls": 150,
+      "own_seconds": 0.030004000000000003,
+      "cumulative_seconds": 1.9339933
+    },
+    {
+      "function": "core.py:144:grams",
+      "calls": 300,
+      "own_seconds": 0.019052,
+      "cumulative_seconds": 0.0364559
+    },
+    {
+      "function": "residual.py:108:residual_features",
+      "calls": 1296,
+      "own_seconds": 0.010930700000000002,
+      "cumulative_seconds": 1.2355611
+    },
+    {
+      "function": "e03_profile.py:30:fetchone",
+      "calls": 6907,
+      "own_seconds": 0.0098274,
+      "cumulative_seconds": 0.046051
+    },
+    {
+      "function": "core.py:140:<genexpr>",
+      "calls": 51632,
+      "own_seconds": 0.0092863,
+      "cumulative_seconds": 0.0092863
+    },
+    {
+      "function": "residual.py:56:channel_candidates",
+      "calls": 150,
+      "own_seconds": 0.0075452,
+      "cumulative_seconds": 143.6744904
+    },
+    {
+      "function": "residual.py:100:<lambda>",
+      "calls": 6907,
+      "own_seconds": 0.0059424000000000005,
+      "cumulative_seconds": 2.0605761
+    },
+    {
+      "function": "retrieval.py:111:_terms",
+      "calls": 200,
+      "own_seconds": 0.0050431,
+      "cumulative_seconds": 0.044434
+    },
+    {
+      "function": "core.py:146:<genexpr>",
+      "calls": 23674,
+      "own_seconds": 0.0045169,
+      "cumulative_seconds": 0.0045169
+    },
+    {
+      "function": "retrieval.py:133:_search",
+      "calls": 200,
+      "own_seconds": 0.0040339,
+      "cumulative_seconds": 118.53653440000001
+    },
+    {
+      "function": "pair_features.py:59:<genexpr>",
+      "calls": 18144,
+      "own_seconds": 0.0033661000000000003,
+      "cumulative_seconds": 0.0033661000000000003
+    },
+    {
+      "function": "residual.py:111:<genexpr>",
+      "calls": 10368,
+      "own_seconds": 0.0032482,
+      "cumulative_seconds": 0.0032482
+    },
+    {
+      "function": "pair_features.py:60:<genexpr>",
+      "calls": 18144,
+      "own_seconds": 0.0029077,
+      "cumulative_seconds": 0.0029077
+    },
+    {
+      "function": "retrieval.py:149:_numeric_block",
+      "calls": 100,
+      "own_seconds": 0.0023650000000000003,
+      "cumulative_seconds": 20.952960400000002
+    },
+    {
+      "function": "e03_profile.py:20:__init__",
+      "calls": 7185,
+      "own_seconds": 0.0018966,
+      "cumulative_seconds": 0.0018966
+    },
+    {
+      "function": "pair_features.py:55:<genexpr>",
+      "calls": 5184,
+      "own_seconds": 0.0018524000000000001,
+      "cumulative_seconds": 0.0018524000000000001
+    },
+    {
+      "function": "e03_profile.py:23:fetchall",
+      "calls": 278,
+      "own_seconds": 0.0015569000000000002,
+      "cumulative_seconds": 0.11145890000000001
+    },
+    {
+      "function": "pair_features.py:56:<genexpr>",
+      "calls": 5184,
+      "own_seconds": 0.0011964,
+      "cumulative_seconds": 0.0011964
+    },
+    {
+      "function": "retrieval.py:41:_tokens",
+      "calls": 200,
+      "own_seconds": 0.0011394,
+      "cumulative_seconds": 0.0020180000000000003
+    },
+    {
+      "function": "pair_features.py:57:<genexpr>",
+      "calls": 5184,
+      "own_seconds": 0.0010294,
+      "cumulative_seconds": 0.0010294
+    },
+    {
+      "function": "pair_features.py:21:cached_views",
+      "calls": 1228,
+      "own_seconds": 0.0010006000000000001,
+      "cumulative_seconds": 0.4852617
+    },
+    {
+      "function": "retrieval.py:151:<lambda>",
+      "calls": 1112,
+      "own_seconds": 0.0003281,
+      "cumulative_seconds": 0.0004395
+    },
+    {
+      "function": "retrieval.py:150:<lambda>",
+      "calls": 94,
+      "own_seconds": 5.2900000000000005e-05,
+      "cumulative_seconds": 6.560000000000001e-05
+    },
+    {
+      "function": "e03_profile.py:59:<lambda>",
+      "calls": 3,
+      "own_seconds": 5.1e-06,
+      "cumulative_seconds": 5.1e-06
+    },
+    {
+      "function": "e03_profile.py:60:<lambda>",
+      "calls": 3,
+      "own_seconds": 2.9e-06,
+      "cumulative_seconds": 2.9e-06
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+origin	https://github.com/wbsg-uni-mannheim/SC-Block.git (fetch)
+origin	https://github.com/wbsg-uni-mannheim/SC-Block.git (push)
+41d1bb3c616e2f24ac877b38aa3205bdbad33771

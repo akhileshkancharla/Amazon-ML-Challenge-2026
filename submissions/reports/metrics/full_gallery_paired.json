@@ -1,0 +1,32 @@
+{
+  "queries": 893,
+  "components": 893,
+  "paired_delta_macro_f05": 0.05858664318432292,
+  "component_bootstrap_seed": 71,
+  "component_bootstrap_replicates": 2000,
+  "component_bootstrap_95pct": [
+    0.04031797209405909,
+    0.07585941363739754
+  ],
+  "positive_query_differences": 117,
+  "negative_query_differences": 55,
+  "unchanged_queries": 721,
+  "by_country": {
+    "India": {
+      "queries": 366,
+      "paired_delta_macro_f05": 0.09437422087216132
+    },
+    "US": {
+      "queries": 527,
+      "paired_delta_macro_f05": 0.03373227234229472
+    }
+  },
+  "comparison": "E02 threshold 0.93 versus E03 threshold 0.96, both selected on this validation fold",
+  "limitation": "bootstrap conditions on fixed models and reused policy-selection fold; it does not cover France shift or test labels",
+  "sha256": {
+    "e02_scored": "765a893b5bba45eb754f47cc7596266964a5dbd9ae9d9d01d930cae438e44b05",
+    "e03_scored": "05f2ee4df9a673c3fd4f6331837dafc84c6836c54b3fff3460551503448f5c5a",
+    "folds": "33c2d1a8c8b5ecdf5ba2ef1a56681a92cd09998dd9b87581efe9d1816f5ec7ea",
+    "truth": "70bc1d8a16c667e0155c2105d0ab2ebe41d7e7a85d8a529e3ca81c6c3a5af037"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "src\\audit.py": "d7cfa200908543396cdec059944c4715790d5342aa8ee07240e6a7093d2f8661",
+  "src\\build_deliverables.py": "e579ec47d14688782958acb4223f2d4084b4834c0f5144db1e1c92fdc4d8e012",
+  "src\\decision.py": "1fa9dd4c1600e13f3416268f0b243c830c5e1a93c78749b6e0022590d6e4f21d",
+  "src\\diagnostics.py": "2d890b9aca830a31a3caead562589697ebe4e10ef0f552a5c54e3a043659ec2e",
+  "src\\inspect_repositories.py": "dea089cd07bc3779b0cba4bb86c858cc21c122b91ffdb2589e6d788f39c00c66",
+  "src\\oracle.py": "6647b4391e0ab96c0df63a8ff536fa8e00577b48f492e3c723deaac582315d6b",
+  "src\\strict_validate.py": "0d1c0317ee8139debe49b8b839fb8e68ec0e18350c0c47d0638d0450ecb5d81c",
+  "reports\\ARCHITECTURE.md": "d0bdc99b1a7f1fef07a9899d492ff203ed66a2fb7260aa6f0335e9699052c1d5",
+  "reports\\DATASET_FINDINGS.md": "f16a42066f7c2189f5a933eef0b3098cc85c9945918f412cc32865e9bb7fb06b",
+  "reports\\IMPLEMENTATION_BLUEPRINT.md": "d229bba88a18171e6ec9509fee5c09e5cd23e4bf5e6f7ce22c8309abc3d32339",
+  "reports\\RESEARCH_DOSSIER.md": "b6543dd5ddae82f227bb7634caf26cd9c2ebaee2e8c74c2b909453b9fcd06379",
+  "reports\\STRATEGY.md": "221abc8c8976b48b82e31c146dbb516bd0689da548c9216845004d8327160b2d",
+  "reports\\VALIDATION_AND_EXPERIMENTS.md": "0ed42c472720e7ce7cc11ec1907c2a38758a887b8771ed21f69b8e68da933e15",
+  "configs\\baseline.json": "9f043eb693b2b44181098fa74879c646e5ad4efe3734572dea02a88a0983a6c1",
+  "tests\\test_decision.py": "59a2f822b7112d6b4d5449081c13938a80715c8da732bd30412367d9152db575",
+  "tests\\test_oracle.py": "86ccba68e4b65320d6537212a642ed7b812b5d94dc65e2f14cc214e5f5e2819b",
+  "tests\\test_validator.py": "a8b13da11d5ad9cd66a95fe2142a48f0392847708b01271cb21ef6806257c629"
+}

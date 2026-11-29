@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+artifacts/
+outputs/
+output/
+output_v2/
+output_v3/
+models/
+cache/
+lfs/
+*.log
+*.tmp

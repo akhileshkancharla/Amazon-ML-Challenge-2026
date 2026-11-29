@@ -1,0 +1,41 @@
+{
+  "experiment_id": "E03_full_gallery_decision_20260926",
+  "decision": "E03 improves full-gallery validation but complete E03 delta inference exceeds the remaining day; select the E02-derived global-0.93 output",
+  "validation_queries": 893,
+  "full_training_gallery_rows": 10320219,
+  "public_e02_score": 0.687,
+  "e02_sampled_gallery_macro_f05_at_0_70": 0.8818165677,
+  "e02_full_gallery_macro_f05_at_0_70": 0.7329605357,
+  "e02_full_gallery_macro_f05_at_0_93": 0.7534095405,
+  "e03_full_gallery_macro_f05_at_0_96": 0.8119961837,
+  "e02_full_gallery_candidate_recall": 0.6402202073,
+  "e03_full_gallery_candidate_recall": 0.705634715025907,
+  "e02_full_gallery_candidate_oracle": 0.8218981871,
+  "e03_full_gallery_candidate_oracle": 0.90008881387614,
+  "test_weak_queries": 268643,
+  "benchmark_queries": 1000,
+  "benchmark_seconds_per_weak_query": 2.556811069,
+  "projected_serial_residual_hours": 190.797054447,
+  "selected_policy": {
+    "global_threshold": 0.93,
+    "source_thresholds": null,
+    "numeric_conflict_rejection": false,
+    "margin_requirement": 0.0,
+    "cardinality_cap": null,
+    "unseen_country_threshold": 0.93
+  },
+  "output": {
+    "directory": "output_v2",
+    "queries": 1732544,
+    "candidate_pairs": 50288193,
+    "matches": 4138566,
+    "matching_sha256": "d2d9cbd09c486d5e0b5d1e18968111c1761a217cbeecc42d8c6965c37a493925",
+    "candidate_sha256": "9ec133edf14a8fc718aa22732d9c14c1d063fe830e706b646575fb40113e9d09",
+    "full_stream_validation_passed": true,
+    "strict_and_official_shards": 18,
+    "strict_passes": 18,
+    "official_passes": 18
+  },
+  "e02_original_matching_sha256": "dfee90891d30e34b4e0f2777b86c24dae8c96c4508a83d054cfdd5f03addaa67",
+  "uploaded": false
+}

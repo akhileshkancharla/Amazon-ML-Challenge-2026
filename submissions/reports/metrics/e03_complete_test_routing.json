@@ -1,0 +1,20 @@
+{
+  "queries": 1732544,
+  "selected": 268643,
+  "tiers": {
+    "2": 26642,
+    "0": 169042,
+    "1": 72959
+  },
+  "countries": {
+    "France": 26642,
+    "India": 169042,
+    "US": 72959
+  },
+  "seconds": 185.33528289999958,
+  "rule": "existing complete label-free E02 weak gate",
+  "shards": {
+    "queries_0.tsv": "f7a0324a0aee257a2f4da7d77df3bda08ed1ef4f355ed7e435a1ac1b7dcab2ed",
+    "queries_1.tsv": "6665bef0efaf5903bbd6e8cfffbdd09189ddd5968d31509dc953200bab78ec4f"
+  }
+}

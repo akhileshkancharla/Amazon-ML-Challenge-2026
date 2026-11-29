@@ -1,0 +1,213 @@
+{
+  "validation_queries": 893,
+  "all": {
+    "retrieved_edges": 2493,
+    "oracle": 0.9433422908212789,
+    "added_per_query": 12.122060470324747,
+    "by_country": {
+      "India": {
+        "candidate_recall": 0.8105691056910569,
+        "oracle": 0.9406748780430908
+      },
+      "US": {
+        "candidate_recall": 0.8051668460710442,
+        "oracle": 0.9451948014034747
+      }
+    },
+    "by_source": {
+      "3": {
+        "candidate_recall": 0.8048933500627352
+      },
+      "2": {
+        "candidate_recall": 0.8099062918340026
+      }
+    }
+  },
+  "without": {
+    "larger_limits": {
+      "retrieved_edges": 2493,
+      "oracle": 0.9433422908212789,
+      "added_per_query": 8.219484882418813,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.8105691056910569,
+          "oracle": 0.9406748780430908
+        },
+        "US": {
+          "candidate_recall": 0.8051668460710442,
+          "oracle": 0.9451948014034747
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8048933500627352
+        },
+        "2": {
+          "candidate_recall": 0.8099062918340026
+        }
+      }
+    },
+    "transliteration": {
+      "retrieved_edges": 2490,
+      "oracle": 0.9420188662055808,
+      "added_per_query": 10.356103023516237,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.808130081300813,
+          "oracle": 0.9374458666173581
+        },
+        "US": {
+          "candidate_recall": 0.8051668460710442,
+          "oracle": 0.9451948014034747
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8042659974905897
+        },
+        "2": {
+          "candidate_recall": 0.8085676037483266
+        }
+      }
+    },
+    "name_ngrams": {
+      "retrieved_edges": 2492,
+      "oracle": 0.9432404889277636,
+      "added_per_query": 10.228443449048152,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.8097560975609757,
+          "oracle": 0.9404264925488037
+        },
+        "US": {
+          "candidate_recall": 0.8051668460710442,
+          "oracle": 0.9451948014034747
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8042659974905897
+        },
+        "2": {
+          "candidate_recall": 0.8099062918340026
+        }
+      }
+    },
+    "address_ngrams": {
+      "retrieved_edges": 2489,
+      "oracle": 0.9419806904955127,
+      "added_per_query": 9.95632698768197,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.8097560975609757,
+          "oracle": 0.9405041130157684
+        },
+        "US": {
+          "candidate_recall": 0.8035522066738429,
+          "oracle": 0.9430061693524138
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8042659974905897
+        },
+        "2": {
+          "candidate_recall": 0.8078982597054887
+        }
+      }
+    },
+    "sorted_suffix_name": {
+      "retrieved_edges": 2493,
+      "oracle": 0.9433422908212789,
+      "added_per_query": 12.101903695408735,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.8105691056910569,
+          "oracle": 0.9406748780430908
+        },
+        "US": {
+          "candidate_recall": 0.8051668460710442,
+          "oracle": 0.9451948014034747
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8048933500627352
+        },
+        "2": {
+          "candidate_recall": 0.8099062918340026
+        }
+      }
+    },
+    "rare_numeric": {
+      "retrieved_edges": 2490,
+      "oracle": 0.9412192971669301,
+      "added_per_query": 10.522956326987682,
+      "by_country": {
+        "India": {
+          "candidate_recall": 0.808130081300813,
+          "oracle": 0.9354950055476446
+        },
+        "US": {
+          "candidate_recall": 0.8051668460710442,
+          "oracle": 0.9451948014034747
+        }
+      },
+      "by_source": {
+        "3": {
+          "candidate_recall": 0.8042659974905897
+        },
+        "2": {
+          "candidate_recall": 0.8085676037483266
+        }
+      }
+    }
+  },
+  "transliteration_address": {
+    "retrieved_edges": 2488,
+    "oracle": 0.9399976744447475,
+    "added_per_query": 4.564389697648377,
+    "by_country": {
+      "India": {
+        "candidate_recall": 0.8073170731707318,
+        "oracle": 0.9352466200533576
+      },
+      "US": {
+        "candidate_recall": 0.8046286329386437,
+        "oracle": 0.9432972681966435
+      }
+    },
+    "by_source": {
+      "3": {
+        "candidate_recall": 0.8030112923462986
+      },
+      "2": {
+        "candidate_recall": 0.8085676037483266
+      }
+    }
+  },
+  "transliteration_address_larger": {
+    "retrieved_edges": 2489,
+    "oracle": 0.9411174952734149,
+    "added_per_query": 8.584546472564389,
+    "by_country": {
+      "India": {
+        "candidate_recall": 0.8073170731707318,
+        "oracle": 0.9352466200533576
+      },
+      "US": {
+        "candidate_recall": 0.8051668460710442,
+        "oracle": 0.9451948014034747
+      }
+    },
+    "by_source": {
+      "3": {
+        "candidate_recall": 0.8036386449184442
+      },
+      "2": {
+        "candidate_recall": 0.8085676037483266
+      }
+    }
+  },
+  "seconds": 76.88667349999923
+}

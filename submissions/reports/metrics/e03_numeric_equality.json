@@ -1,0 +1,7 @@
+{
+  "queries": 20,
+  "candidate_pairs": 336,
+  "exact_candidate_and_feature_equality": true,
+  "channel": "rare_numeric",
+  "changes": "persistent immutable read-only connection, prepared statement cache, bounded file temporary storage; original retrieval SQL and channel logic"
+}

@@ -1,0 +1,7 @@
+src/ber/e03_experiment.py text eol=lf
+src/ber/e03_channel_overlap.py text eol=lf
+src/ber/residual.py text eol=lf
+trained/e03_validation_model.txt -text
+configs/e03_residual_retrieval.json -text
+reports/metrics/e03_residual_validation.json -text
+reports/e03_missed_links.tsv -text

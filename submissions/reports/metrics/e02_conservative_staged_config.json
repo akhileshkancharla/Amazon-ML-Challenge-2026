@@ -1,0 +1,51 @@
+{
+  "queries": 1732544,
+  "scored_pairs": 50288193,
+  "selected_matches": 4138566,
+  "selected_per_query": 2.3887220180266704,
+  "selected_by_country": {
+    "US": 1634887,
+    "France": 764053,
+    "India": 1739626
+  },
+  "queries_by_country": {
+    "US": 663106,
+    "France": 259452,
+    "India": 809986
+  },
+  "selected_per_query_by_country": {
+    "France": 2.9448722692444074,
+    "India": 2.147723540900707,
+    "US": 2.4654987287100405
+  },
+  "seconds": 147.3014844999998,
+  "policy": {
+    "threshold": 0.93,
+    "source2_threshold": null,
+    "source3_threshold": null,
+    "reject_numeric": false,
+    "cap": null,
+    "margin_requirement": 0.0,
+    "ambiguous_extra": 0.0,
+    "unseen_threshold": null,
+    "known_countries": [
+      "India",
+      "US"
+    ]
+  },
+  "inputs": {
+    "e02_matching_sha256": "dfee90891d30e34b4e0f2777b86c24dae8c96c4508a83d054cfdd5f03addaa67",
+    "e02_scored_sha256": "21cde5f7581d59b88c068985b49ab3e320e996b3adf1b898017be95a7b74bfce",
+    "e02_candidate_sha256": "9ec133edf14a8fc718aa22732d9c14c1d063fe830e706b646575fb40113e9d09"
+  },
+  "outputs": {
+    "matching": {
+      "sha256": "d2d9cbd09c486d5e0b5d1e18968111c1761a217cbeecc42d8c6965c37a493925",
+      "bytes": 75919200
+    },
+    "candidate": {
+      "sha256": "9ec133edf14a8fc718aa22732d9c14c1d063fe830e706b646575fb40113e9d09",
+      "bytes": 670608889
+    }
+  }
+}

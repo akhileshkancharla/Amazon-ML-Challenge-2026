@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "queries": 1000,
+  "pairs": 275827,
+  "manifest_sha256": "a40c7630ff3a27b74c5e62c6191dbeb39e49ffc8cad1512446e5ed9d1f057bb8",
+  "summary_sha256": "8bd7a6fefdba0c703e3ffbcba8f31df2057c1aa6a535a17d907c0e4a6b735f99"
+}

@@ -1,0 +1,20 @@
+{
+  "queries": 1732544,
+  "selected": 174368,
+  "tiers": {
+    "2": 14381,
+    "1": 61530,
+    "0": 98457
+  },
+  "countries": {
+    "France": 14381,
+    "US": 61530,
+    "India": 98457
+  },
+  "seconds": 1622.9697514,
+  "rule": "best preserved E02 probability <0.85 and address contains a numeric span of at least two digits; priority India, then US, then unseen countries",
+  "shards": {
+    "queries_0.tsv": "736e122f9662aacd1e173fdff8919bafb61626f7ffccc94688a443cc3a440d95",
+    "queries_1.tsv": "29db2fdb1d19962b012c797ab7e8434a0c061cc5cd761503833329febba38ced"
+  }
+}

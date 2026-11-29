@@ -1,0 +1,45 @@
+{
+  "config_sha256": "c48231d85fe473a71bb6140f29ce44650d1511f7f5515508b464eb4a0a741d8b",
+  "input_sha256": {
+    "train_ground_truth.tsv": "70bc1d8a16c667e0155c2105d0ab2ebe41d7e7a85d8a529e3ca81c6c3a5af037",
+    "train_source1.tsv": "591af0e1dfeb65cab71ea6ee8cb69df00f92d6ba6fa79e05746c938775d14973",
+    "train_source2.tsv": "6336c1a055eec79cf8a6d99fdc8d32a2e4d9dc2662e00963cb35d66b89ed09ed",
+    "train_source3.tsv": "67da22f5151898ff3006febd836c1a159e97ae95efa7257a5aff4fda685e58e9"
+  },
+  "code_sha256": {
+    "__init__.py": "6540b6f94f42fc22d82e601a4277306034185c44acb3b8814ccebedc8109fce6",
+    "baselines.py": "d0a808a6a8d01f2d0f054c7ac5acb07b92ebfb08c8e64005e350275d467e4193",
+    "bootstrap.py": "6b195f3b6240ae0744ac04811a1bc0cfcfc5fb4444a402c31eaa9e52dc24b81c",
+    "channel_analysis.py": "03f9545a0eaeb4c219f520367ac1ddab9b1bd6d0558d62c449e47946e5df0dbe",
+    "cli.py": "5e0985860112a3d7d4bb8c1ab63260ebcfe59ca9a3e3b3e872b33376064c2102",
+    "core.py": "9e0f520ff879463a1656babd793685eaf210273a13fca6152bbcc460a8a9ef88",
+    "evaluate.py": "5c9bc768b7b672990afc7876dd23f84331fb19e1f27fe0c305cbc24745dfc2cf",
+    "folds.py": "826cc8a491ee22b3a75cd1a3251b2d12b3d2045c390ae4c7bbfa8409d5302d2e",
+    "ledger.py": "403558baf00060bb5fa37237ee66eaebb960c0cbd2b97a942e3a4c515aed73c5",
+    "manifest_validate.py": "3338b4307db1ba77971e41ba1bb634854a0ed5e3800856e1c8960ff4a1ab58f4",
+    "missed_detail.py": "dfdfc7947eb10b9b6d8d7b9bcc7bd0219a4e5452eb964fbe0dff95cb38a62a0d",
+    "parallel.py": "a07d9dfe9e30a0e7647bc17b169a462aacc2f65a3bb9c45e9938f52592d332a2",
+    "provenance.py": "b05ff558d02a0749c4c4b72aaf914f9a7ab06d4374fa4ecfd4f42380f6e97b44",
+    "replay.py": "071640030b1185d7c1b2a3fa4970370ef6a9191e5900df24a54c095a54dcd608",
+    "resources.py": "fecdb674cdb58ce0a5572cfcbb5a5cff517554731700dbd3170dba79808ff251",
+    "retrieval.py": "2dcb3a7987d219f91a786ac9e34e7060acf9ca6712221e94843098c5d70512e0",
+    "subset.py": "328fe6603f0a45b8b67c83f77a60e9bc3ee819cc62d7057a923cb6b4f0b748b4",
+    "summarize.py": "38daf537723136cb82e3c0e2a67443bad79b6cdb62577d08ec9889193d02faae",
+    "target_folds.py": "4d8ddbde86e0feb95476e7f2ded7e69e2dccd8de2f8812deb4e5d74f57acb2f6",
+    "target_segments.py": "2cc9c81844bed5daee4df480b2afa33c0b315dd3f47ae9fffd5add428b65d45e",
+    "verify.py": "f8f7419ff5ddd40a2fb3291aac50ee273b1bd5d92cf7c63cb897185f064c8fe5"
+  },
+  "gallery_index_sha256": "c33ef687bea1ac89c067526e6f521c9ad8cbaa04d89d9efd61f8846c0a01f429",
+  "gallery_metadata_sha256": "f7094fb0dddf63de4c71a2f18907aeda66ba7e4183ecdc3fe7d220c57002b2fd",
+  "output_sha256": {
+    "candidate_manifest.tsv": "a40c7630ff3a27b74c5e62c6191dbeb39e49ffc8cad1512446e5ed9d1f057bb8",
+    "query_summary.jsonl": "8bd7a6fefdba0c703e3ffbcba8f31df2057c1aa6a535a17d907c0e4a6b735f99",
+    "raw_candidates.jsonl": "4a09584325708e4b5180c17b8b6aa24af4690fa727f8a690fa88a4a4da539064",
+    "evaluation.json": "5117b2cb3b68ef012108ea02e7e7e32a1463b2ccd67948c81c6caee305c477d3",
+    "sweep.json": "73efb9a810070f1da970bb43a6c3512c074d32cf5c33aa6019db7930908e5bef",
+    "sharded_benchmark.json": "54e50da84651040a4bc03bd64b1cfc74249ebd00d4ac428a475488a9dd5368d8"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sqlite": "3.53.1",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

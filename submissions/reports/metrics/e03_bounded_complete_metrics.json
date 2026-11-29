@@ -1,0 +1,123 @@
+{
+  "overall": {
+    "queries": 893,
+    "candidate_recall": 0.6606217616580311,
+    "candidate_oracle_macro_f05": 0.853705209708004,
+    "all_links_recovered_rate": 0.3396004700352526,
+    "macro_f05": 0.7812938590983152,
+    "pair_precision": 0.9185433636799233,
+    "pair_recall": 0.6207901554404145,
+    "candidate_pairs": 30118,
+    "candidates_per_query": 33.72676371780515,
+    "true_links_retrieved": 2040,
+    "true_links": 3088,
+    "selected_matches": 2087,
+    "singleton_accuracy": 0.6904761904761905,
+    "singletons": 42,
+    "correct_singletons": 29,
+    "sources": {
+      "3": {
+        "truth": 1594,
+        "retrieved": 1059,
+        "selected": 1090,
+        "tp": 993,
+        "candidate_recall": 0.664366373902133,
+        "pair_precision": 0.9110091743119266,
+        "pair_recall": 0.622961104140527
+      },
+      "2": {
+        "truth": 1494,
+        "retrieved": 981,
+        "selected": 997,
+        "tp": 924,
+        "candidate_recall": 0.6566265060240963,
+        "pair_precision": 0.9267803410230692,
+        "pair_recall": 0.6184738955823293
+      }
+    }
+  },
+  "countries": {
+    "India": {
+      "queries": 366,
+      "candidate_recall": 0.6219512195121951,
+      "candidate_oracle_macro_f05": 0.8216621162499017,
+      "all_links_recovered_rate": 0.3418803418803419,
+      "macro_f05": 0.7311089453004549,
+      "pair_precision": 0.8790123456790123,
+      "pair_recall": 0.5788617886178862,
+      "candidate_pairs": 14134,
+      "candidates_per_query": 38.61748633879781,
+      "true_links_retrieved": 765,
+      "true_links": 1230,
+      "selected_matches": 810,
+      "singleton_accuracy": 0.5333333333333333,
+      "singletons": 15,
+      "correct_singletons": 8,
+      "sources": {
+        "3": {
+          "truth": 625,
+          "retrieved": 396,
+          "selected": 423,
+          "tp": 366,
+          "candidate_recall": 0.6336,
+          "pair_precision": 0.8652482269503546,
+          "pair_recall": 0.5856
+        },
+        "2": {
+          "truth": 605,
+          "retrieved": 369,
+          "selected": 387,
+          "tp": 346,
+          "candidate_recall": 0.6099173553719008,
+          "pair_precision": 0.8940568475452196,
+          "pair_recall": 0.571900826446281
+        }
+      }
+    },
+    "US": {
+      "queries": 527,
+      "candidate_recall": 0.686221743810549,
+      "candidate_oracle_macro_f05": 0.8759590469104068,
+      "all_links_recovered_rate": 0.338,
+      "macro_f05": 0.8161471388896195,
+      "pair_precision": 0.9436178543461238,
+      "pair_recall": 0.6485468245425189,
+      "candidate_pairs": 15984,
+      "candidates_per_query": 30.330170777988616,
+      "true_links_retrieved": 1275,
+      "true_links": 1858,
+      "selected_matches": 1277,
+      "singleton_accuracy": 0.7777777777777778,
+      "singletons": 27,
+      "correct_singletons": 21,
+      "sources": {
+        "2": {
+          "truth": 889,
+          "retrieved": 612,
+          "selected": 610,
+          "tp": 578,
+          "candidate_recall": 0.688413948256468,
+          "pair_precision": 0.9475409836065574,
+          "pair_recall": 0.6501687289088864
+        },
+        "3": {
+          "truth": 969,
+          "retrieved": 663,
+          "selected": 667,
+          "tp": 627,
+          "candidate_recall": 0.6842105263157895,
+          "pair_precision": 0.9400299850074962,
+          "pair_recall": 0.6470588235294118
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "ordinary_e02": 0.93,
+    "weak_e03_seen": 0.96,
+    "weak_e03_unseen": 0.97
+  },
+  "model_retrained": false,
+  "gallery_rebuilt": false,
+  "routing": "existing complete E02 weak gate"
+}

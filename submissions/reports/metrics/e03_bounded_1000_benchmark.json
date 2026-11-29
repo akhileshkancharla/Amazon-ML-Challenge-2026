@@ -1,0 +1,43 @@
+{
+  "queries": 1000,
+  "workers": 2,
+  "wall_seconds": 76.60944790000212,
+  "wall_seconds_per_query": 0.07660944790000213,
+  "retrieval_worker_seconds": 109.10313450005197,
+  "pair_feature_worker_seconds": 33.86493150010938,
+  "scoring_worker_seconds": 2.0603066000403487,
+  "peak_worker_working_set_bytes": 282726400,
+  "worker_measurements": [
+    {
+      "queries": 500,
+      "resumed_queries": 0,
+      "seconds": 73.72251269999833,
+      "retrieval_seconds": 55.28944220003905,
+      "pair_feature_seconds": 17.025509599967336,
+      "scoring_seconds": 1.008171699999366,
+      "peak_working_set_bytes": 282726400,
+      "numeric_words": 2,
+      "numeric_spans": 1,
+      "model_sha256": "ef460f3fc00331406262153c24a11d0bceac79751bcd35960667eef2ce185357",
+      "query_shard_sha256": "056e45ecf22f59319b7956071b526fb40be99c6170843430941daede17a4d6e8",
+      "delta_sha256": "442c7af0d5e5240a7f9c86ee3046b02c3805d641de8dec2511d0c8bcd2400dc5"
+    },
+    {
+      "queries": 500,
+      "resumed_queries": 0,
+      "seconds": 72.10507789999974,
+      "retrieval_seconds": 53.81369230001292,
+      "pair_feature_seconds": 16.839421900142042,
+      "scoring_seconds": 1.0521349000409828,
+      "peak_working_set_bytes": 282607616,
+      "numeric_words": 2,
+      "numeric_spans": 1,
+      "model_sha256": "ef460f3fc00331406262153c24a11d0bceac79751bcd35960667eef2ce185357",
+      "query_shard_sha256": "4d6869ed64e47411d727c409c786cdcffa75f3e788567680781a39d70854d227",
+      "delta_sha256": "5691702fe04a86498c76363469326b4eebf88fc2cc9fd1dfd59a8f70aa20c34a"
+    }
+  ],
+  "projected_268643_query_hours": 5.716831086722298,
+  "projected_174368_query_hours": 3.710621169840992,
+  "projection_excludes": "assembly and strict/official validation, separately reserved at least three hours"
+}

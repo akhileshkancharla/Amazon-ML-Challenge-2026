@@ -1,0 +1,6 @@
+# Python 3.12.14; E00/E01 remain standard-library-only.
+# E02 baseline model and pair features:
+lightgbm==4.6.0
+numpy==2.3.5
+rapidfuzz==3.14.3
+scipy==1.18.1

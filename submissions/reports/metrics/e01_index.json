@@ -1,0 +1,16 @@
+{
+  "gallery": {
+    "2": {
+      "seen": 5034616,
+      "indexed": 266755
+    },
+    "3": {
+      "seen": 5285603,
+      "indexed": 280474
+    }
+  },
+  "seconds": 838.954519699997,
+  "disk_bytes": 1359437824,
+  "gallery_fraction": 0.05,
+  "forced_truth_targets": 34536
+}

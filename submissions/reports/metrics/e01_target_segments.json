@@ -1,0 +1,81 @@
+{
+  "missing_truth_targets_from_gallery": 0,
+  "segments": {
+    "country:India": {
+      "truth_edges": 1336,
+      "retrieved_edges": 1317,
+      "edge_recall": 0.9857784431137725
+    },
+    "country:US": {
+      "truth_edges": 2122,
+      "retrieved_edges": 2121,
+      "edge_recall": 0.9995287464655985
+    },
+    "source:2": {
+      "truth_edges": 1702,
+      "retrieved_edges": 1694,
+      "edge_recall": 0.9952996474735605
+    },
+    "source:3": {
+      "truth_edges": 1756,
+      "retrieved_edges": 1744,
+      "edge_recall": 0.9931662870159453
+    },
+    "target_address_script:ASCII": {
+      "truth_edges": 3158,
+      "retrieved_edges": 3146,
+      "edge_recall": 0.9962001266624446
+    },
+    "target_address_script:Devanagari": {
+      "truth_edges": 173,
+      "retrieved_edges": 169,
+      "edge_recall": 0.976878612716763
+    },
+    "target_address_script:Tamil": {
+      "truth_edges": 17,
+      "retrieved_edges": 17,
+      "edge_recall": 1.0
+    },
+    "target_address_script:other_non_ascii": {
+      "truth_edges": 110,
+      "retrieved_edges": 106,
+      "edge_recall": 0.9636363636363636
+    },
+    "target_missing_address:False": {
+      "truth_edges": 3298,
+      "retrieved_edges": 3280,
+      "edge_recall": 0.9945421467556095
+    },
+    "target_missing_address:True": {
+      "truth_edges": 160,
+      "retrieved_edges": 158,
+      "edge_recall": 0.9875
+    },
+    "target_missing_name:False": {
+      "truth_edges": 3458,
+      "retrieved_edges": 3438,
+      "edge_recall": 0.9942163100057837
+    },
+    "target_name_script:ASCII": {
+      "truth_edges": 2987,
+      "retrieved_edges": 2983,
+      "edge_recall": 0.9986608637428859
+    },
+    "target_name_script:Devanagari": {
+      "truth_edges": 136,
+      "retrieved_edges": 129,
+      "edge_recall": 0.9485294117647058
+    },
+    "target_name_script:Tamil": {
+      "truth_edges": 11,
+      "retrieved_edges": 8,
+      "edge_recall": 0.7272727272727273
+    },
+    "target_name_script:other_non_ascii": {
+      "truth_edges": 324,
+      "retrieved_edges": 318,
+      "edge_recall": 0.9814814814814815
+    }
+  },
+  "summary_sha256": "8bd7a6fefdba0c703e3ffbcba8f31df2057c1aa6a535a17d907c0e4a6b735f99"
+}

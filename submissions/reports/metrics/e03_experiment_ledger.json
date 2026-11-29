@@ -1,0 +1,20 @@
+{
+  "experiment_id": "E03R",
+  "baseline_commit": "c45b160",
+  "hypothesis": "Label-free weak-query routing into local residual lexical channels raises the candidate oracle enough for the existing LightGBM to improve grouped validation macro F0.5.",
+  "controlled_change": "Retain transliteration, address character n-grams, and rare tokens combined with numeric address spans for weak queries; retrain the 120-round LightGBM with expanded hard negatives and residual evidence features.",
+  "validation": "seed-17 component-grouped fold0, 893 queries, 3088 truth edges, 5% sampled training gallery with forced selected truth targets",
+  "e02_macro_f05": 0.8818165677449972,
+  "e03_macro_f05": 0.9202633452394078,
+  "e02_candidate_oracle": 0.899502335517158,
+  "e03_candidate_oracle": 0.9432404889277637,
+  "e03_added_candidates_per_query": 6.182530795072788,
+  "e03_runtime_seconds": 255.76967180000065,
+  "e03_peak_working_set_bytes": 722206720,
+  "decision": "Retain three residual channels for a later delta-inference measurement; do not replace the scoring E02 submission or infer complete test in this task.",
+  "configuration": "configs/e03_residual_retrieval.json",
+  "metrics": "reports/metrics/e03_residual_validation.json",
+  "per_link_audit": "reports/e03_missed_links.tsv",
+  "delta_plan": "reports/E03_DELTA_INFERENCE_PLAN.md",
+  "limitations": "The sampled gallery forces selected truth targets; channels and threshold were selected on the reported validation fold; full-gallery runtime and precision are unmeasured."
+}

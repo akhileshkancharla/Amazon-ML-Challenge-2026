@@ -1,0 +1,68 @@
+{
+  "queries": 893,
+  "threshold": 0.7,
+  "macro_f05": 0.8818165677449972,
+  "precision": 0.9864176570458404,
+  "recall": 0.7525906735751295,
+  "tp": 2324,
+  "fp": 32,
+  "fn": 764,
+  "singleton_accuracy": 1.0,
+  "singleton_queries": 42,
+  "predicted_match_count": {
+    "0": 84,
+    "1": 123,
+    "2": 223,
+    "3": 221,
+    "4": 139,
+    "5": 64,
+    "6": 28,
+    "7": 9,
+    "8": 1,
+    "9": 1
+  },
+  "by_country": {
+    "India": {
+      "queries": 366,
+      "score_sum": 311.41864929335327,
+      "tp": 896,
+      "fp": 17,
+      "fn": 334,
+      "precision": 0.9813800657174151,
+      "recall": 0.7284552845528456,
+      "macro_f05": 0.8508706264845718
+    },
+    "US": {
+      "queries": 527,
+      "score_sum": 476.04354570292935,
+      "tp": 1428,
+      "fp": 15,
+      "fn": 430,
+      "precision": 0.9896049896049897,
+      "recall": 0.7685683530678149,
+      "macro_f05": 0.9033084358689362
+    }
+  },
+  "by_source": {
+    "2": {
+      "tp": 1129,
+      "fp": 17,
+      "fn": 365,
+      "precision": 0.9851657940663177,
+      "recall": 0.7556894243641231
+    },
+    "3": {
+      "tp": 1195,
+      "fp": 15,
+      "fn": 399,
+      "precision": 0.987603305785124,
+      "recall": 0.7496863237139272
+    }
+  },
+  "candidate_recall": 0.7733160621761658,
+  "candidate_oracle_macro_f05": 0.899502335517158,
+  "truth_edges": 3088,
+  "retrieved_edges": 2388,
+  "all_positive_candidate_pairs_train": 9468,
+  "bounded_negative_pairs_train": 80316
+}

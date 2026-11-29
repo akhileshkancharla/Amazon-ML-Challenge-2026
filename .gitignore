@@ -1,0 +1,113 @@
+# ==========================================
+# Ignore everything by default
+# ==========================================
+/*
+
+# Root project files
+!/.gitignore
+!/README.md
+!/experiments.csv
+!/environment.audit.json
+!/deliverable_sha256.json
+
+# Original source code and documentation
+!/src/
+!/reports/
+!/configs/
+!/tests/
+
+# Selected research references
+!/evidence/
+/evidence/*
+!/evidence/code_review/
+!/evidence/ditto/
+/evidence/ditto/*
+!/evidence/ditto/README.md
+!/evidence/ditto/LICENSE
+!/evidence/foursquare/
+/evidence/foursquare/*
+!/evidence/foursquare/README.md
+!/evidence/foursquare/LICENSE
+!/evidence/sc-block/
+/evidence/sc-block/*
+!/evidence/sc-block/README.md
+!/evidence/sc-block/LICENSE
+
+# Competition documentation and utilities
+!/student_resource/
+/student_resource/*
+!/student_resource/README.md
+!/student_resource/Documentation_template.md
+!/student_resource/utils/
+
+# Main competition solution
+!/submissions/
+/submissions/*
+!/submissions/README.md
+!/submissions/AGENTS.md
+!/submissions/.gitignore
+!/submissions/.gitattributes
+!/submissions/experiments.jsonl
+!/submissions/pyproject.toml
+!/submissions/requirements.lock
+!/submissions/src/
+!/submissions/tests/
+!/submissions/configs/
+!/submissions/reports/
+!/submissions/prompts/
+!/submissions/colab/
+!/submissions/trained/
+
+# ==========================================
+# Global exclusions
+# ==========================================
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated databases and arrays
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.npy
+*.raw
+
+# Temporary files
+*.tmp
+*.log
+*.zip
+*.pkl
+*.pkl.gz
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+.ipynb_checkpoints/
+
+# Nested Git metadata backups
+.git_backup/
+
+# Preserve research repository references
+!/evidence/ditto/REPOSITORY.txt
+!/evidence/foursquare/REPOSITORY.txt
+!/evidence/sc-block/REPOSITORY.txt

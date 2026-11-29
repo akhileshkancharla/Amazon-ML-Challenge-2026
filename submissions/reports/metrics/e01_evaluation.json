@@ -1,0 +1,181 @@
+{
+  "overall": {
+    "queries": 1000,
+    "truth_edges": 3458,
+    "retrieved_edges": 3438,
+    "all_truth_retrieved": 982,
+    "oracle_sum": 997.698971507795,
+    "candidate_pairs": 275827,
+    "edge_recall": 0.9942163100057837,
+    "all_truth_fraction": 0.982,
+    "candidate_oracle_macro_f05": 0.9976989715077951,
+    "mean_candidates": 275.827,
+    "all_truth_fraction_positive_queries": 0.9811320754716981,
+    "candidate_count_p50": 285.5,
+    "candidate_count_p95": 320.0,
+    "candidate_count_p99": 320.0,
+    "candidate_count_max": 320,
+    "reduction_ratio_gallery": 0.9994959569028689
+  },
+  "segments": {
+    "cardinality:0": {
+      "queries": 46,
+      "truth_edges": 0,
+      "retrieved_edges": 0,
+      "all_truth_retrieved": 46,
+      "oracle_sum": 46.0,
+      "candidate_pairs": 12913,
+      "edge_recall": null,
+      "all_truth_fraction": 1.0,
+      "candidate_oracle_macro_f05": 1.0,
+      "mean_candidates": 280.7173913043478
+    },
+    "cardinality:1": {
+      "queries": 67,
+      "truth_edges": 67,
+      "retrieved_edges": 66,
+      "all_truth_retrieved": 66,
+      "oracle_sum": 66.0,
+      "candidate_pairs": 18981,
+      "edge_recall": 0.9850746268656716,
+      "all_truth_fraction": 0.9850746268656716,
+      "candidate_oracle_macro_f05": 0.9850746268656716,
+      "mean_candidates": 283.2985074626866
+    },
+    "cardinality:2": {
+      "queries": 166,
+      "truth_edges": 332,
+      "retrieved_edges": 331,
+      "all_truth_retrieved": 165,
+      "oracle_sum": 165.83333333333331,
+      "candidate_pairs": 46455,
+      "edge_recall": 0.9969879518072289,
+      "all_truth_fraction": 0.9939759036144579,
+      "candidate_oracle_macro_f05": 0.9989959839357428,
+      "mean_candidates": 279.84939759036143
+    },
+    "cardinality:3-4": {
+      "queries": 460,
+      "truth_edges": 1597,
+      "retrieved_edges": 1588,
+      "all_truth_retrieved": 451,
+      "oracle_sum": 459.2954545454546,
+      "candidate_pairs": 126933,
+      "edge_recall": 0.9943644333124608,
+      "all_truth_fraction": 0.9804347826086957,
+      "candidate_oracle_macro_f05": 0.9984683794466405,
+      "mean_candidates": 275.9413043478261
+    },
+    "cardinality:5+": {
+      "queries": 261,
+      "truth_edges": 1462,
+      "retrieved_edges": 1453,
+      "all_truth_retrieved": 254,
+      "oracle_sum": 260.57018362900715,
+      "candidate_pairs": 70545,
+      "edge_recall": 0.993844049247606,
+      "all_truth_fraction": 0.9731800766283525,
+      "candidate_oracle_macro_f05": 0.9983531939808703,
+      "mean_candidates": 270.28735632183907
+    },
+    "country:India": {
+      "queries": 397,
+      "truth_edges": 1336,
+      "retrieved_edges": 1317,
+      "all_truth_retrieved": 380,
+      "oracle_sum": 394.7465905554142,
+      "candidate_pairs": 118802,
+      "edge_recall": 0.9857784431137725,
+      "all_truth_fraction": 0.9571788413098237,
+      "candidate_oracle_macro_f05": 0.994323905681144,
+      "mean_candidates": 299.24937027707807
+    },
+    "country:US": {
+      "queries": 603,
+      "truth_edges": 2122,
+      "retrieved_edges": 2121,
+      "all_truth_retrieved": 602,
+      "oracle_sum": 602.952380952381,
+      "candidate_pairs": 157025,
+      "edge_recall": 0.9995287464655985,
+      "all_truth_fraction": 0.9983416252072969,
+      "candidate_oracle_macro_f05": 0.9999210297717761,
+      "mean_candidates": 260.4063018242123
+    },
+    "missing_address:False": {
+      "queries": 1000,
+      "truth_edges": 3458,
+      "retrieved_edges": 3438,
+      "all_truth_retrieved": 982,
+      "oracle_sum": 997.698971507795,
+      "candidate_pairs": 275827,
+      "edge_recall": 0.9942163100057837,
+      "all_truth_fraction": 0.982,
+      "candidate_oracle_macro_f05": 0.9976989715077951,
+      "mean_candidates": 275.827
+    },
+    "missing_name:False": {
+      "queries": 1000,
+      "truth_edges": 3458,
+      "retrieved_edges": 3438,
+      "all_truth_retrieved": 982,
+      "oracle_sum": 997.698971507795,
+      "candidate_pairs": 275827,
+      "edge_recall": 0.9942163100057837,
+      "all_truth_fraction": 0.982,
+      "candidate_oracle_macro_f05": 0.9976989715077951,
+      "mean_candidates": 275.827
+    },
+    "script:ASCII": {
+      "queries": 1000,
+      "truth_edges": 3458,
+      "retrieved_edges": 3438,
+      "all_truth_retrieved": 982,
+      "oracle_sum": 997.698971507795,
+      "candidate_pairs": 275827,
+      "edge_recall": 0.9942163100057837,
+      "all_truth_fraction": 0.982,
+      "candidate_oracle_macro_f05": 0.9976989715077951,
+      "mean_candidates": 275.827
+    },
+    "source:2": {
+      "queries": 1000,
+      "truth_edges": 1702,
+      "retrieved_edges": 1694,
+      "all_truth_retrieved": 992,
+      "oracle_sum": 996.346590909091,
+      "candidate_pairs": 137377,
+      "edge_recall": 0.9952996474735605,
+      "all_truth_fraction": 0.992,
+      "candidate_oracle_macro_f05": 0.996346590909091,
+      "mean_candidates": 137.377
+    },
+    "source:3": {
+      "queries": 1000,
+      "truth_edges": 1756,
+      "retrieved_edges": 1744,
+      "all_truth_retrieved": 990,
+      "oracle_sum": 997.8047014260248,
+      "candidate_pairs": 138450,
+      "edge_recall": 0.9931662870159453,
+      "all_truth_fraction": 0.99,
+      "candidate_oracle_macro_f05": 0.9978047014260248,
+      "mean_candidates": 138.45
+    }
+  },
+  "gallery": {
+    "2": {
+      "seen": 5034616,
+      "indexed": 266755
+    },
+    "3": {
+      "seen": 5285603,
+      "indexed": 280474
+    }
+  },
+  "source_artifacts": {
+    "candidate_manifest.tsv": "a40c7630ff3a27b74c5e62c6191dbeb39e49ffc8cad1512446e5ed9d1f057bb8",
+    "query_summary.jsonl": "8bd7a6fefdba0c703e3ffbcba8f31df2057c1aa6a535a17d907c0e4a6b735f99",
+    "index.json": "f7094fb0dddf63de4c71a2f18907aeda66ba7e4183ecdc3fe7d220c57002b2fd"
+  }
+}
